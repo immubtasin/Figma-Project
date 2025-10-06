@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+li {
+  list-style: none;
+}
+
+.container {
+  width: 1166px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+header {
+  background: #EEEDDE;
+  padding-top: 63px;
+}
+
+.nav_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav_wrapper ul {
+  display: flex;
+  gap: 100px;
+}
+
+.nav_wrapper ul li {
+  position: relative;
+  font-size: 16px;
+  font-weight: 300;
+  color: #203239;
+  transition: .4s;
+}
+
+.nav_wrapper ul li:hover {
+  font-weight: 600;
+}
+
+.nav_wrapper ul li::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  background-color: #f6762e;
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 20px;
+  transition: .4s;
+}
+
+.nav_wrapper ul li:hover::after {
+  width: 20px;
+}
+
+/* HERO SECTION */
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 0;
+}
+
+.text-content h1 {
+  width: 777px;
+  font-size: 56px;
+  font-weight: 600;
+  color: #203239;
+  line-height: 150%;
+}
+
+.text-content p {
+  width: 544px;
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(32, 50, 57, 0.55);
+  line-height: 30px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.input_box {
+  position: relative;
+}
+
+.input_box input {
+  width: 508px;
+  height: 70px;
+  border-radius: 15px;
+  border: none;
+  padding-left: 56px;
+}
+
+.input_box .location_icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #f6762e;
+}
+
+.input_box button {
+  width: 130px;
+  height: 70px;
+  background: white;
+  border: none;
+  border-radius: 15px;
+  color: rgba(32, 50, 57, 0.55);
+  font-size: 16px;
+  font-weight: 300;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.input_box button:hover {
+  background: #F6762E;
+  color: white;
+  transition: all .3s ease;
+}
+
+.image-content img {
+  width: 100%;
+}
+
+/* MAIN SECTION */
+#main h2 {
+  width: 533px;
+  line-height: 150%;
+  font-size: 36px;
+  font-weight: 600;
+  color: #203239;
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+
+.main-cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.card {
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0px 4px 10px rgba(115, 108, 108, 0.3);
+  transform: translateY(-5px);
+}
+
+.card::after {
+  content: "";
+  width: 8px;
+  height: 30px;
+  background: #FF7527;
+  position: absolute;
+  top: 17px;
+  left: 0;
+  border-radius: 15px;
+}
+
+.card_title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card_title h4 {
+  color: #F6762E;
+}
+
+.card p {
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(32, 50, 57, 0.55);
+  line-height: 30px;
+  margin: 20px 0;
+}
+
+.btn_card {
+  display: flex;
+  align-items: center;
+}
+
+.btn_card button {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  margin-right: 10px;
+  cursor: pointer;
+}
